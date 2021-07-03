@@ -1,0 +1,1 @@
+https://stackoverflow.com/questions/2811453/how-to-stop-an-app-on-heroku
